@@ -5,5 +5,9 @@
 
 ## Summoner Preview Card (Horizontal) 
 
+### [Figma] [NEW!]
+![](https://i.ibb.co/tbWsrkd/Full-Component-3.png)
+
 ### [Photoshop]
 ![](https://i.ibb.co/zPMqXw0/Summoner-Preview-Horizontal.png)
+
